@@ -1,0 +1,17 @@
+{
+  "name": "rtl-sku-naming-barcode-taxonomy",
+  "displayName": "Chuẩn hóa quy tắc đặt mã SKU, biến thể và mã vạch Barcode/EAN-13",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/rtl-sku-naming-barcode-taxonomy",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Chuẩn hóa quy tắc đặt mã SKU, biến thể và mã vạch Barcode/EAN-13 - Thiết kế hệ thống đặt mã SKU phân cấp theo ngành hàng, thương hiệu | AI Skill Bán lẻ & Chuỗi cung ứng",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill rtl-sku-naming-barcode-taxonomy cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho rtl-sku-naming-barcode-taxonomy"
+  ]
+}
